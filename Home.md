@@ -3,7 +3,7 @@
 
 ## A detailed list of this wiki is provided below:
 
-* Description of the project
+* [Project Abstract](https://github.com/moralesja560/SAP_Label_Print/wiki/Project_Descr)
 * Technical Workflow
 * Required libraries and versions
 * Functions
